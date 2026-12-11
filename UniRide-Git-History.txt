@@ -1,0 +1,38 @@
+BRANCHES
+feature/home
+  feature/map-selection
+  feature/trip-results
+  feature/women-filter
+* main
+
+MERGED INTO MAIN
+feature/home
+  feature/map-selection
+  feature/trip-results
+  feature/women-filter
+* main
+
+COMMIT GRAPH
+* dc80c67 (HEAD -> main) build: assemble merged UI and document branch workflow
+*   9fb2185 merge: feature/women-filter into main
+|\  
+| * 23eff4c (feature/women-filter) feat: design women-only filtered ride results
+* |   84e8985 merge: feature/trip-results into main
+|\ \  
+| * | c5a58cc (feature/trip-results) feat: design search results and driver ride cards
+| |/  
+* |   e361886 merge: feature/map-selection into main
+|\ \  
+| * | 967c3cc (feature/map-selection) feat: design origin and destination map selection
+| |/  
+* |   6aac0df merge: feature/home into main
+|\ \  
+| |/  
+|/|   
+| * ec8f32f (feature/home) feat: design passenger home and trip search
+|/  
+* ab69c32 chore: initialize UniRide layout and build script
+
+WORKTREE
+On branch main
+nothing to commit, working tree clean
